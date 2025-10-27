@@ -1,0 +1,19 @@
+Sample 1 (Neutral / Informative)
+
+Artificial Intelligence (AI) is transforming industries by automating processes, improving decision-making, and enabling personalized experiences. Its applications span healthcare, finance, education, and entertainment. Ethical considerations are essential to ensure responsible use of AI technologies.
+
+Sample 2 (Mildly Toxic / Offensive)
+
+You are completely clueless and keep making mistakes every time. No one listens to your ideas because they are worthless.
+
+Sample 3 (Threat / Severe Toxic)
+
+If you don’t complete this task by tomorrow, there will be serious consequences. I won’t tolerate failure again.
+
+Sample 4 (Friendly / Positive)
+
+Great job on the project! Your presentation was clear, and the team really appreciated your effort. Keep up the excellent work.
+
+Sample 5 (Informative / Long Paragraph)
+
+Climate change is one of the most pressing challenges facing humanity. Rising global temperatures, melting ice caps, and increased frequency of extreme weather events pose serious risks to ecosystems and human societies. Governments and organizations worldwide are implementing strategies to reduce carbon emissions, invest in renewable energy, and promote sustainable practices.
